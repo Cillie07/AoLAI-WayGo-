@@ -1,0 +1,20 @@
+# lingkungan Python lokal
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# versi lama (sudah digabung ke waygo.py)
+app.py
+data.py
+flood_model.py
+live.py
+routing.py
+templates/
+static/app.js
+static/style.css
+
+# lain-lain
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
